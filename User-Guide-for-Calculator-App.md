@@ -13,4 +13,4 @@ How to sum up the price of coffee and sandwich in calculator app
 1. Select the price of coffee.
 1. Select the symbol of addition (+).
 1. Select the price of sandwich.
-1. Press equal symbol.
+1. Press equal symbol (=).
