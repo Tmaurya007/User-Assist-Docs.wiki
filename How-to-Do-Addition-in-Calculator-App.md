@@ -1,0 +1,24 @@
+# Concept
+## Summary
+Here you will learn how to do addition in the Calculator.
+## Detailed Overview
+Calculations has many functions such as
+* Addition 
+* Subtraction 
+* Multiplication
+* Division, etc.
+
+![This is a calculator](https://github.com/Tmaurya007/User-Assist-Docs/blob/main/Mobile%20Calculator.png)
+# Task
+## Summary
+Here we will add price of coffee (1 $) and sandwich (2 $).
+## Prerequisites
+Ensure that you have to add the price of coffee and sandwich only.
+## Steps
+1. Open the calculator app in your mobile.
+1. Select the price of coffee (1 $).
+1. Select the symbol of addition (+).
+1. Select the price of sandwich (2 $).
+1. Press equal symbol (=).
+## Result
+Ensure that addition of price of coffee and sandwich is equal to 3 $.
