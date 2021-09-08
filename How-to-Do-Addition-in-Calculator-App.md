@@ -18,7 +18,14 @@ Ensure that you have to add the price of coffee and sandwich only.
 1. Open the calculator app in your mobile.
 1. Select the price of coffee (1 $).
 1. Select the symbol of addition (+).
+
+![Addition in Calculator](https://github.com/Tmaurya007/User-Assist-Docs/blob/main/Calculator1.png)
 1. Select the price of sandwich (2 $).
 1. Press equal symbol (=).
+
+![Final Addition in Calculator](https://github.com/Tmaurya007/User-Assist-Docs/blob/main/Calculator2.png)
 ## Result
 Ensure that addition of price of coffee and sandwich is equal to 3 $.
+## Example
+Check the image below:
+
