@@ -1,3 +1,7 @@
+# Table of Content
+1. [Concept](#Concept-)
+1. [Task](#Task-)
+
 # Concept
 ## Summary
 Here you will learn how to do addition in the Calculator.
@@ -27,5 +31,6 @@ Ensure that you have to add the price of coffee and sandwich only.
 ## Result
 Ensure that addition of price of coffee and sandwich is equal to 3 $.
 ## Example
-Check the image below:
+See the image below for more detail:
 
+![Calculation Example](https://github.com/Tmaurya007/User-Assist-Docs/blob/main/Calculator3.png)
