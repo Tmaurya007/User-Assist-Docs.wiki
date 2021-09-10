@@ -17,4 +17,20 @@ The calculator has various features:
 # Task
 ## Summary
 Here you will learn how to use the Calculator.
-## Detailed Overview
+## Prerequisites
+Latest version of calculator enabled you to use all the features.
+## Steps
+1. Click on Calculator icon to open it in your mobile.
+1. You can see Standard features of the Calculator.
+1. You can use Standard feature to perform the following calculations:
+* Sum up numbers
+* Divide numbers
+* Multiply numbers
+* Subtract numbers, etc.
+1. Click on Navigation bars.
+1. The Navigation panel has two category:
+* 1. **Calculator**
+* 1. **Converter**
+
+
+## Result
