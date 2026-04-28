@@ -1,6 +1,6 @@
 = Use the Calculator in Laptop
 
-The Calculator app for Windows is a touch-friendly version of the desktop calculator in previous versions of Windows.
+The Windows Calculator app is a touch-optimized evolution of the classic desktop calculator.
 
 You can open multiple calculators at once in resizable desktop windows and switch between *Standard, Scientific, Graphing, Programmer,* and *Date Calculation* modes. Additionally, it functions as a *Converter*, allowing you to switch between *Currency, Volume, Length, Weight and Mass, Temperature,* and *Energy*.
 
