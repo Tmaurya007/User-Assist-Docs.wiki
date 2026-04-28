@@ -2,9 +2,9 @@
 
 The Calculator app for Windows is a touch-friendly version of the desktop calculator in previous versions of Windows.
 
-You can open multiple calculators at the same time in resizable windows on the desktop and switch between *Standard, Scientific, Graphing, Programmer, Date calculation,* and *Converter* modes.
+You can open multiple calculators at once in resizable desktop windows and switch between *Standard, Scientific, Graphing, Programmer,* and *Date Calculation* modes. Additionally, it functions as a *Converter*, allowing you to switch between *Currency, Volume, Length, Weight and Mass, Temperature,* and *Energy*.
 
-To get started, select Start, and then select Calculator in the list of apps.
+To get started, select Start, and then select *Calculator* in the list of apps.
 
 Select *Open Navigation*  to switch modes. Use *Standard* mode for basic math, *Scientific* for advanced calculations, *Graphing* to see graphs of equations, *Programmer* for binary code, *Date calculation* for working with dates, and options under *Converter* for converting units of measurement.
 
